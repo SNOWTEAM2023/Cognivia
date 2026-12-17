@@ -226,14 +226,11 @@ fine-tuned_model_generate.py && (evaluation_with_NLP.py & evaluate_with_existing
 If you find our work useful, please consider citing our papers:
 
 ```bibtex
-@misc{chen2026cogniviacognitivebehavioraltherapy,
-      title={Cognivia: A Cognitive Behavioral Therapy Copilot for Evidence-Based Mental Healthcare}, 
-      author={Qi Chen and Siria Xiyueyao Luo and Jian Wang and Yuan Shi and Haocong Rao and Xuejiao Zhao},
-      year={2026},
-      eprint={2607.25681},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2607.25681}, 
+@article{chen2026cognivia,
+  title={Cognivia: A Cognitive Behavioral Therapy Copilot for Evidence-Based Mental Healthcare},
+  author={Chen, Qi and Luo, Siria Xiyueyao and Wang, Jian and Shi, Yuan and Rao, Haocong and Zhao, Xuejiao},
+  journal={arXiv preprint arXiv:2607.25681},
+  year={2026}
 }
 ```
 
